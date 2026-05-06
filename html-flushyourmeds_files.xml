@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files>
+  <file name="HTML-Jammer-eof.html.base32" source="original">
+    <mtime>1778029030</mtime>
+    <size>174774</size>
+    <md5>99239696d4c77b4775f988aae537f708</md5>
+    <crc32>db030f8a</crc32>
+    <sha1>9f0d4a86352a40e218c4c6d2492de09244384c04</sha1>
+    <format>Unknown</format>
+    <viruscheck>1778029433</viruscheck>
+  </file>
+  <file name="HTML-Jammer-eof.html.base32.7z" source="original">
+    <mtime>1778029029</mtime>
+    <size>80216</size>
+    <md5>984920cbe48c58edd2dd0a1887670a55</md5>
+    <crc32>277c86a5</crc32>
+    <sha1>92ca8e6654bfdfd7a66b35bfae424ee95d54d719</sha1>
+    <format>7z</format>
+    <filecount>1</filecount>
+    <viruscheck>1778029433</viruscheck>
+  </file>
+  <file name="HTML-Jammer-eof.html.base32.jar" source="original">
+    <mtime>1778029027</mtime>
+    <size>87708</size>
+    <md5>d3900005c197067a035574bff21d1a67</md5>
+    <crc32>9bba1090</crc32>
+    <sha1>044785d93a999f9de09e1d239a6154d1528c5e6f</sha1>
+    <format>Unknown</format>
+    <viruscheck>1778029433</viruscheck>
+  </file>
+  <file name="HTML-Jammer-eof.html.base32.tar" source="original">
+    <mtime>1778029024</mtime>
+    <size>184320</size>
+    <md5>2171c148f3ae9747deaf36d46c10366e</md5>
+    <crc32>ea7dba46</crc32>
+    <sha1>282f3861c6d4198edf2b552d47538ee7d1255414</sha1>
+    <format>TAR</format>
+    <filecount>1</filecount>
+  </file>
+  <file name="HTML-Jammer-eof.html.base32.tar.gz" source="original">
+    <mtime>1778029022</mtime>
+    <size>87757</size>
+    <md5>76f09f80246c741082e974d56c072dbf</md5>
+    <crc32>cb4434bf</crc32>
+    <sha1>a7f6730f0c03046b962d49bc5a306162597b1591</sha1>
+    <format>GZIP</format>
+    <viruscheck>1778029433</viruscheck>
+  </file>
+  <file name="HTML-Jammer-eof.html.base32.zip" source="original">
+    <mtime>1778029019</mtime>
+    <size>86578</size>
+    <md5>0d4bab2baeb09264f1fb0a62cb7709e4</md5>
+    <crc32>03220b47</crc32>
+    <sha1>31023b67a3ff3df2350aa43f08cfef06317d01d0</sha1>
+    <format>ZIP</format>
+    <filecount>1</filecount>
+    <viruscheck>1778029433</viruscheck>
+  </file>
+  <file name="HTML-Jammer-eof.html.base64" source="original">
+    <mtime>1778029016</mtime>
+    <size>145648</size>
+    <md5>8a3de077890548a1b37675a80823545f</md5>
+    <crc32>a7281739</crc32>
+    <sha1>278e692e6f1ed3f5d76b363d4d6f9070747aa06c</sha1>
+    <format>Unknown</format>
+    <viruscheck>1778029433</viruscheck>
+  </file>
+  <file name="HTML-Jammer-eof.html.base64.7z" source="original">
+    <mtime>1778029014</mtime>
+    <size>75404</size>
+    <md5>27430d8b6a8fae007d926de08d379656</md5>
+    <crc32>9176dc08</crc32>
+    <sha1>05249d2460afd5637dc4f5811fca14768869e48e</sha1>
+    <format>7z</format>
+    <filecount>1</filecount>
+    <viruscheck>1778029433</viruscheck>
+  </file>
+  <file name="HTML-Jammer-eof.html.base64.jar" source="original">
+    <mtime>1778029011</mtime>
+    <size>81157</size>
+    <md5>4fd98cde2e2eefa0a85abe088b5d2b0d</md5>
+    <crc32>e9990ae8</crc32>
+    <sha1>ccf7faf58a0985164c44d6e32bf45a747dc54fcd</sha1>
+    <format>Unknown</format>
+    <viruscheck>1778029433</viruscheck>
+  </file>
+  <file name="HTML-Jammer-eof.html.base64.tar" source="original">
+    <mtime>1778029008</mtime>
+    <size>153600</size>
+    <md5>072b3b51110365e234aa50f86001d78a</md5>
+    <crc32>c87688ce</crc32>
+    <sha1>5c013b801ef4566e61ce42f154cd729a8fc00214</sha1>
+    <format>TAR</format>
+    <filecount>1</filecount>
+  </file>
+  <file name="HTML-Jammer-eof.html.base64.tar.gz" source="original">
+    <mtime>1778029001</mtime>
+    <size>81153</size>
+    <md5>60f7ec8fa22e9ded72eccd79e265aae5</md5>
+    <crc32>dc3256bf</crc32>
+    <sha1>9fe4ac7edf736d4b4f6f0b85b91a9d2c14be9a68</sha1>
+    <format>GZIP</format>
+    <viruscheck>1778029433</viruscheck>
+  </file>
+  <file name="HTML-Jammer-eof.html.base64.zip" source="original">
+    <mtime>1778028986</mtime>
+    <size>79920</size>
+    <md5>d5c06962f98d3a5cad1a4cc5b383d886</md5>
+    <crc32>0dc673e2</crc32>
+    <sha1>001ee2b4da0540435dc6ea8b75b825d63016cdd1</sha1>
+    <format>ZIP</format>
+    <filecount>1</filecount>
+    <viruscheck>1778029433</viruscheck>
+  </file>
+  <file name="html-flushyourmeds_archive.torrent" source="metadata">
+    <btih>953e41cafb7cd0bd657204fcdbf5cda170c97278</btih>
+    <mtime>1778029434</mtime>
+    <size>3794</size>
+    <md5>b129744d6f2619d28265511fa6323907</md5>
+    <crc32>49b49b05</crc32>
+    <sha1>9fff6f9b667d3b1bb54ada706a6a09fd707436e0</sha1>
+    <format>Archive BitTorrent</format>
+  </file>
+  <file name="html-flushyourmeds_files.xml" source="original">
+    <format>Metadata</format>
+    <md5>7523521cd519392e65c28af942f5412d</md5>
+    <summation>md5</summation>
+  </file>
+  <file name="html-flushyourmeds_meta.sqlite" source="original">
+    <mtime>1778029043</mtime>
+    <size>81920</size>
+    <md5>774c3f3a20199b6f41dc7aa9383be360</md5>
+    <crc32>05c0c962</crc32>
+    <sha1>0b1090729bcbfd24b558040ca50063463c0ec586</sha1>
+    <format>Metadata</format>
+  </file>
+  <file name="html-flushyourmeds_meta.xml" source="original">
+    <mtime>1778029433</mtime>
+    <size>3070</size>
+    <md5>b489e8c7528b27ded999b9e6a8375ba5</md5>
+    <crc32>4a45b3f2</crc32>
+    <sha1>b3d4154ce79d08c32eb859d2153c20361a92565d</sha1>
+    <format>Metadata</format>
+  </file>
+</files>
